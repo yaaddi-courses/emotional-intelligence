@@ -4,7 +4,7 @@
   "description": "Understanding and managing your own emotions, and reading and responding well to other people's, at home and at work.",
   "image": "cover.png",
   "file": "emotional-intelligence.zip",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "tags": [
     "emotional-intelligence",
     "self-improvement",
@@ -51,6 +51,11 @@
       "version": "1.1.5",
       "date": "2026-12-25",
       "notes": "More careful wording on research claims, clearer explanations and answer options, and new pictures for several decks."
+    },
+    {
+      "version": "1.1.6",
+      "date": "2026-12-26",
+      "notes": "Clarified teamwork comparison between EQ and IQ."
     }
   ],
   "toc": [
