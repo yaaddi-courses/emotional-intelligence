@@ -6,7 +6,7 @@
 Some situations set off strong feelings almost every time, and you may have already noticed which ones they are for you. Spotting them gives you a head start. Once the feeling begins, two techniques help. One changes how you think about the situation. The other settles the body when anxiety is high. In this article we connect all three: know what sets you off, change the story, and calm the body.
 
 ## Trigger {#trigger}
-A trigger is a specific thing that reliably sets off a strong emotional reaction in you, in a pattern that repeats. It might be a certain tone of voice, a type of message, being interrupted or being ignored. The reaction can seem out of proportion to what actually happened. That is because the trigger is touching something older, such as a past experience or a deep need.
+A trigger is a specific thing that reliably sets off a strong emotional reaction in you, in a pattern that repeats. It might be a certain tone of voice, a type of message, being interrupted or being ignored. The reaction can seem out of proportion to what actually happened. That often happens because the trigger is touching something deeper, such as a past experience, fatigue, or an unmet need.
 
 Finding your triggers is mostly a matter of watching for patterns. The next time you react strongly, write down what happened right before, what you felt in your body and what you did. After a few entries, the same situations will appear again. Then you can prepare. You can plan a pause, choose another moment for a hard conversation, or ask for what you need.
 
