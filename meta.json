@@ -4,7 +4,7 @@
   "description": "Understanding and managing your own emotions, and reading and responding well to other people's, at home and at work.",
   "image": "cover.png",
   "file": "emotional-intelligence.zip",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "tags": [
     "emotional-intelligence",
     "self-improvement",
@@ -61,6 +61,11 @@
       "version": "1.2.0",
       "date": "2026-12-27",
       "notes": "Clearer wording and formatting in cards and articles. New, sharper pictures."
+    },
+    {
+      "version": "1.2.1",
+      "date": "2027-01-02",
+      "notes": "Updated pictures."
     }
   ],
   "toc": [
